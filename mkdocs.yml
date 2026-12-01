@@ -1,9 +1,9 @@
 site_name: DS · ML · AI Interview Prep
 site_description: Notes and worked answers for Data Science, Machine Learning and AI interviews.
-# After creating the GitHub repo, set these two lines (replace USERNAME / REPO):
-# site_url: https://USERNAME.github.io/REPO/
-# repo_url: https://github.com/USERNAME/REPO
-# edit_uri: edit/main/docs/
+site_url: https://amelia-ng.github.io/ds-collection/
+repo_url: https://github.com/amelia-ng/ds-collection
+repo_name: amelia-ng/ds-collection
+edit_uri: edit/main/docs/
 
 copyright: Personal interview notes
 
