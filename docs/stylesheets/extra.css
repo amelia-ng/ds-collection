@@ -9,7 +9,7 @@
   --paper: #fdfcf9;
   --sidebar: #f6f4ef;
   --rule: #e7e3da;
-  --accent: #8a3b2e;          /* muted brick red */
+  --accent: #301605;
   --accent-soft: #f4e9e5;
 
   --md-default-bg-color: var(--paper);
@@ -124,9 +124,9 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 .md-nav--primary .md-nav__item--section > .md-nav__link {
   margin-top: 1em;
   font-size: 0.68rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--md-default-fg-color--lighter);
   background: none;
 }
@@ -139,7 +139,7 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 .md-nav--secondary .md-nav__title {
   font-size: 0.66rem;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--md-default-fg-color--lighter);
   background: none;
   box-shadow: none;

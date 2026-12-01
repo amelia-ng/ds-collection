@@ -5,7 +5,7 @@ repo_url: https://github.com/amelia-ng/ds-collection
 repo_name: amelia-ng/ds-collection
 edit_uri: edit/main/docs/
 
-copyright: Personal interview notes
+copyright: DS - ML - AI Interview Prep
 
 theme:
   name: material
