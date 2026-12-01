@@ -1,0 +1,15 @@
+# Order of top-level sections in the sidebar.
+# Pages inside each folder are picked up automatically (alphabetical, index.md first).
+nav:
+  - Home: index.md
+  - Statistics & Probability: stats
+  - Machine Learning: ml
+  - Deep Learning: deep-learning
+  - AI & LLMs: ai
+  - Coding: coding
+  - SQL: sql
+  - ML System Design: system-design
+  - Behavioral: behavioral
+  - Meta:
+      - Writing guide: guide.md
+      - Tags: tags.md
