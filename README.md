@@ -20,3 +20,9 @@ python3 -m venv .venv
 
 Every push to `main` builds and deploys to GitHub Pages via `.github/workflows/deploy.yml`.
 One-time setup: in the repo go to **Settings → Pages → Source** and pick **GitHub Actions**.
+
+Push Command: 
+
+```bash
+git add -A && git commit -m "Add notes on X" && git push
+```
