@@ -16,3 +16,6 @@ tags:
 
 ??? question "Question goes here?"
     Answer goes here.
+
+
+If there is no question, it look like this
