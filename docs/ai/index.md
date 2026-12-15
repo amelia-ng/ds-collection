@@ -1,6 +1,6 @@
-# AI & LLMs
 
-Transformers, LLMs, fine-tuning, RAG, agents, evaluation and safety.
+# AI
+
 
 ## Topics in this section
 

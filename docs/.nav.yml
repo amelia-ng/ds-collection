@@ -2,14 +2,18 @@
 # Pages inside each folder are picked up automatically (alphabetical, index.md first).
 nav:
   - Home: index.md
-  - Statistics & Probability: stats
-  - Machine Learning: ml
-  - Deep Learning: deep-learning
-  - AI & LLMs: ai
-  - Coding: coding
-  - SQL: sql
-  - ML System Design: system-design
-  - Behavioral: behavioral
+  - Topics:
+      - Statistics & Probability: stats
+      - Programming: coding
+      - SQL: sql
+      - Machine Learning: ml
+      - ML System Design: system-design
+      - Deep Learning: deep-learning
+      - AI: ai
+      - NLP: nlp
+
+  - Interview Prep: 
+      - behavioral.md
   - Meta:
       - Writing guide: guide.md
       - Tags: tags.md

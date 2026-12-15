@@ -1,7 +1,6 @@
-# DS · ML · AI Interview Prep
+# Data Science Archive
 
-Personal interview-prep notes for Data Science, Machine Learning and AI, built with
-[MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and set in EB Garamond.
+Built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/). Archive personal study notes, project description, and more.
 
 ## Write
 

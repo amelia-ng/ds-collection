@@ -1,14 +1,15 @@
-site_name: DS · ML · AI Interview Prep
-site_description: Notes and worked answers for Data Science, Machine Learning and AI interviews.
+site_name: Data Science Archives
+site_description: Archive personal study notes, project description, and more.
 site_url: https://amelia-ng.github.io/ds-collection/
 repo_url: https://github.com/amelia-ng/ds-collection
 repo_name: amelia-ng/ds-collection
 edit_uri: edit/main/docs/
 
-copyright: DS - ML - AI Interview Prep
+copyright: Data Science Archives
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   font:
     text: EB Garamond
@@ -39,7 +40,6 @@ theme:
     - navigation.indexes
     - navigation.path
     - navigation.top
-    - navigation.footer
     - toc.follow
     - search.suggest
     - search.highlight
@@ -54,12 +54,17 @@ extra_css:
 
 extra_javascript:
   - javascripts/mathjax.js
+  - javascripts/sidebar-toggle.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 plugins:
   - search
   - tags
   - awesome-nav
+  - mkdocs-jupyter:
+      include_source: true      # "download notebook" link on each page
+      execute: false            # show saved outputs; don't re-run on build
+      ignore_h1_titles: true    # use the nav title, not the first # heading
 
 markdown_extensions:
   - abbr

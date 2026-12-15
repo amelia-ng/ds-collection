@@ -3,9 +3,11 @@ hide:
   - toc
 ---
 
-# DS · ML · AI Interview Prep
+# Data Science Archives
 
-Notes, derivations and worked answers for Data Science, Machine Learning and AI interviews. Pick a section, or press ++slash++ to search.
+Archive personal study notes, project description, and more. Pick a section, or press ++slash++ to search.
+
+## Notes by Topics
 
 <div class="grid cards" markdown>
 
@@ -50,3 +52,8 @@ Notes, derivations and worked answers for Data Science, Machine Learning and AI 
     STAR stories and project deep-dives.
 
 </div>
+
+## Research and Technical Projects
+
+
+## Prep for Interview

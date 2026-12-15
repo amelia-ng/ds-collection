@@ -90,6 +90,14 @@ def sigmoid(z):
 
 ## Tables
 
+```
+| Metric    | Use when                        |
+|-----------|---------------------------------|
+| Precision | False positives are costly      |
+| Recall    | False negatives are costly      |
+| AUC       | You care about ranking quality  |
+```
+
 | Metric    | Use when                        |
 |-----------|---------------------------------|
 | Precision | False positives are costly      |
@@ -121,6 +129,19 @@ tags:
   - Medium
 ---
 ```
+
+## Icons and Emojis
+
+- https://pictogrammers.com/library/mdi/
+This is the full material- set with bigger previews. Take the name it shows, e.g. account-voice, and write it as :material-account-voice:. Your site supports these shortcode formats:
+```
+- Material Design Icons	:material-<name>:
+- Font Awesome :fontawesome-<style>-<name>:
+- Octicons (GitHub) :octicons-<name>-<size>:
+- Simple Icons (brand logos) :simple-<name>:
+- Regular emoji	:<name>:
+```
+
 
 ## Other bits
 

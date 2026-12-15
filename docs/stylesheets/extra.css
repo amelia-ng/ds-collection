@@ -5,24 +5,24 @@
 /* ---- Colour palette ---------------------------------------------------- */
 :root,
 [data-md-color-scheme="default"] {
-  --ink: #26221e;
-  --paper: #fdfcf9;
-  --sidebar: #f6f4ef;
-  --rule: #e7e3da;
-  --accent: #552200;
-  --accent-soft: #f4e9e5;
+  --ink: #1f2328;
+  --paper: #ffffff;
+  --sidebar: #f6f8fa;
+  --rule: #e5e7eb;
+  --accent: #694A38;
+  --accent-soft: #f5ebe3;
 
   --md-default-bg-color: var(--paper);
   --md-default-fg-color: var(--ink);
-  --md-default-fg-color--light: #241503;
-  --md-default-fg-color--lighter: #241503;
+  --md-default-fg-color--light: #3b4250;
+  --md-default-fg-color--lighter: #6b7280;
   --md-default-fg-color--lightest: var(--rule);
   --md-primary-fg-color: var(--paper);
   --md-primary-bg-color: var(--ink);
   --md-accent-fg-color: var(--accent);
   --md-typeset-a-color: var(--accent);
-  --md-code-bg-color: #f3f1ec;
-  --md-code-fg-color: #3c1e00;
+  --md-code-bg-color: #f6f8fa;
+  --md-code-fg-color: #111417;
 }
 
 [data-md-color-scheme="slate"] {
@@ -30,8 +30,8 @@
   --paper: #1b1a18;
   --sidebar: #201f1c;
   --rule: #34322e;
-  --accent: #e0957f;
-  --accent-soft: #3a2a25;
+  --accent: #d09a6e;
+  --accent-soft: #3a2a20;
 
   --md-hue: 30;
   --md-default-bg-color: var(--paper);
@@ -49,14 +49,13 @@
 
 /* ---- Typography -------------------------------------------------------- */
 /* EB Garamond has a small x-height, so bump the base size a little. */
-html { font-size: 100%; }
-@media screen and (min-width: 100em) { html { font-size: 143.75%; } }
+html { font-size: 143.75%; }   /* same size on every screen width */
 
 body { font-feature-settings: "kern", "liga", "onum"; }
 
 .md-typeset {
   font-size: 0.86rem;
-  line-height: 1.58;
+  line-height: 1.3;
 }
 .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset h4 {
   font-weight: 500;
@@ -83,16 +82,69 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 /* Math */
 .md-typeset .arithmatex { overflow-x: auto; }
 
-/* ---- Header: thin, quiet, paper-coloured -------------------------------- */
+/* ---- Header: half height, no site title -------------------------------- */
 .md-header {
   background: var(--paper);
   color: var(--ink);
   box-shadow: none;
   border-bottom: 1px solid var(--rule);
 }
-.md-header__inner { padding: 0.1rem 0.4rem; }
-.md-header__title { font-weight: 600; font-size: 0.85rem; }
-.md-header__button.md-logo { padding: 0.3rem; }
+.md-header__inner { padding: 0 0.4rem; height: 1.2rem; }
+.md-header__title { height: 1.2rem; line-height: 1.2rem; font-size: 0.7rem; }
+/* Keep the title element as a flexible spacer, but hide its text */
+.md-header__title .md-header__topic { visibility: hidden; }
+.md-header__button { padding: 0.1rem; margin: 0 0.2rem; }
+.md-header__button svg, .md-header__button img { width: 0.9rem; height: 0.9rem; }
+.md-header__button.md-logo { padding: 0.1rem; }
+.md-header__button.md-logo :is(img, svg) { height: 0.9rem; }
+@media screen and (min-width: 60em) {
+  .md-search__form { height: 1rem; }
+  .md-search__input { font-size: 0.65rem; padding-left: 1.8rem; }
+  .md-search__icon[for="__search"] { top: 0; }
+  .md-search__icon svg { width: 0.8rem; height: 0.8rem; }
+}
+.md-source { font-size: 0.6rem; }
+.md-source__icon { height: 1.2rem; width: 1.4rem; }
+.md-source__icon svg { width: 0.8rem; height: 0.8rem; margin-top: 0.2rem; }
+.md-source__facts { display: none; }
+/* Sidebars stick right under the shorter header */
+.md-sidebar { top: 1.2rem; }
+
+/* Desktop: no header bar. The header shrinks to a strip that sits above
+   the left sidebar and holds the search box; the sidebar toggle hangs just
+   outside it, at the top-left of the main text. */
+@media screen and (min-width: 76.25em) {
+  .md-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: auto;
+    width: 12.1rem;
+    border-bottom: 0;
+    border-right: 1px solid var(--rule);
+  }
+  .md-header__inner { height: 1.6rem; padding: 0 0.3rem 0 0.1rem; max-width: none; margin: 0; }
+  .md-header__button.md-logo,
+  .md-header__title,
+  .md-header__source { display: none; }
+  /* The toggle sits just outside the strip, at the top-left of the main text */
+  .md-header .sidebar-toggle {
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 0.4rem);
+    transform: translateY(-50%);
+    margin: 0;
+  }
+  .md-search { flex: 1; }
+  [dir=ltr] .md-search__inner { float: left; width: 100%; }
+  .md-search__form { height: 1.1rem; }
+  /* search results may still open wider than the sidebar */
+  [data-md-toggle=search]:checked ~ .md-header .md-search__inner { width: 34.4rem; }
+  /* sidebars start right under that strip */
+  .md-sidebar { top: 1.6rem; }
+  /* when the sidebar is hidden, the strip shrinks to fit its two controls */
+  .sidebar-hidden .md-header { border-right: 0; }
+}
 .md-header__button.md-logo :is(img, svg) { fill: var(--accent); }
 .md-search__input { background: var(--sidebar); color: var(--ink); border-radius: 6px; }
 .md-search__input::placeholder, .md-search__icon { color: var(--md-default-fg-color--lighter); }
@@ -102,7 +154,13 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 /* ---- Left sidebar: GitBook-style --------------------------------------- */
 @media screen and (min-width: 76.25em) {
   .md-main__inner { position: relative; }
-  .md-content { border-left: 1px solid var(--rule); }
+  /* Pin the sidebar to the left edge of the window */
+  .md-main__inner.md-grid { max-width: none; margin-left: 0; margin-right: 0; }
+  .md-sidebar--primary { border-right: 1px solid var(--rule); }
+  /* Tight left margin */
+  .md-sidebar--primary .md-sidebar__scrollwrap { margin: 0; }
+  [dir=ltr] .md-nav--primary > .md-nav__list { padding-left: 0; }
+  [dir=ltr] .md-nav--primary .md-nav__item > .md-nav__link { margin-right: 0.2rem; }
   .md-nav--primary > .md-nav__title { display: none; }
 }
 .md-nav { font-size: 0.74rem; line-height: 1.35; }
@@ -118,7 +176,7 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 .md-nav__item .md-nav__link--active {
   color: var(--accent);
   background: var(--accent-soft);
-  font-weight: 600;
+  font-weight: normal;
 }
 /* Section headings in the sidebar */
 .md-nav--primary .md-nav__item--section > .md-nav__link {
@@ -134,6 +192,18 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 .md-nav--primary .md-nav__item--section > .md-nav__link--active,
 .md-nav--primary .md-nav__item--section > .md-nav__link a:hover { color: var(--accent); }
 .md-nav--primary .md-nav__item--section > .md-nav { margin-left: 0; }
+/* Small indent per nesting level (e.g. NLP → 1. NLP with… → pages) */
+[dir=ltr] .md-nav--primary .md-nav .md-nav__list { padding-left: 0.5rem; }
+/* No indent directly under a section heading: "Topics" and
+   "Statistics & Probability" share the same left edge */
+[dir=ltr] .md-nav--primary .md-nav__item--section > .md-nav > .md-nav__list { padding-left: 0; }
+/* One line per item: clip long titles with an ellipsis (full text on hover) */
+.md-nav--primary .md-nav__link .md-ellipsis {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 
 /* Right-hand table of contents */
 .md-nav--secondary .md-nav__title {
@@ -150,10 +220,62 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 /* ---- Content area: narrower measure, tighter padding --------------------- */
 .md-grid { max-width: 76rem; }
 .md-main__inner { margin-top: 0.8rem; }
-.md-content__inner { margin: 0 1.2rem 1.5rem; padding-top: 0.4rem; }
+.md-content__inner { margin: 0 1.6rem 1.5rem; padding-top: 0.4rem; }
 @media screen and (min-width: 76.25em) {
-  .md-content__inner { margin-left: 1.8rem; margin-right: 1.8rem; }
-  .md-content { max-width: 46rem; }
+  .md-content__inner { margin-left: 3rem; margin-right: 2.4rem; }
+  /* Centre the text column in the space between the two sidebars, so it
+     sits further right and the TOC is pushed to the far edge. */
+  .md-content { max-width: 52rem; margin-left: auto; margin-right: auto; }
+}
+
+/* Narrower right-hand table of contents */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary { width: 13rem; }
+  .md-nav--secondary { font-size: 0.68rem; }
+}
+
+/* ---- Sidebar toggles: "[" for the left nav, "]" for the right TOC ------- */
+.panel-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: var(--md-default-fg-color--light);
+}
+.panel-toggle:hover { color: var(--accent); }
+.panel-toggle svg { width: 1.1rem; height: 1.1rem; fill: currentColor; display: block; }
+@media screen and (min-width: 76.25em) {
+  .panel-toggle { display: inline-block; }
+  .sidebar-hidden .md-sidebar--primary { display: none; }
+  .toc-hidden .md-sidebar--secondary { display: none; }
+  /* Right toggle: top-right of the main text, just left of the TOC,
+     level with the left toggle. Moves to the window edge when the TOC
+     is hidden. (The header has no transform, so fixed = the window.) */
+  .md-header .toc-toggle {
+    position: fixed;
+    top: 0.8rem;
+    right: 13.4rem;
+    transform: translateY(-50%);
+    margin: 0;
+  }
+  .toc-hidden .md-header .toc-toggle { right: 0.4rem; }
+  /* Light / dark switch: just left of the right toggle, same size */
+  .md-header .md-header__option {
+    position: fixed;
+    top: 0.8rem;
+    right: 15rem;
+    transform: translateY(-50%);
+    margin: 0;
+  }
+  .md-header .md-header__option .md-header__button {
+    margin: 0;
+    padding: 0.1rem;
+    color: var(--md-default-fg-color--light);
+  }
+  .md-header .md-header__option .md-header__button:hover { color: var(--accent); }
+  .md-header .md-header__option svg { width: 1.1rem; height: 1.1rem; }
+  .toc-hidden .md-header .md-header__option { right: 2rem; }
+  .toc-hidden .page-arrow--next { right: 0.4rem; }
 }
 .md-path { font-size: 0.66rem; margin-bottom: 0.3rem; }
 
@@ -193,7 +315,7 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 /* ---- Tags (difficulty / topic labels) ------------------------------------ */
 .md-typeset .md-tag {
   font-size: 0.66rem;
-  font-weight: 600;
+  font-weight: normal;
   padding: 0.2em 0.65em;
   background: var(--accent-soft);
   color: var(--accent);
@@ -213,9 +335,53 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 .md-typeset .grid.cards > ul > li > hr { margin: 0.4em 0; }
 .md-typeset .grid { grid-gap: 0.6rem; }
 
-/* ---- Footer -------------------------------------------------------------- */
-.md-footer { background: var(--sidebar); color: var(--ink); border-top: 1px solid var(--rule); }
-.md-footer__link { padding-top: 0.2rem; padding-bottom: 0.2rem; }
-.md-footer-meta { background: var(--sidebar); border-top: 1px solid var(--rule); }
-.md-footer-meta, .md-footer-meta a { color: var(--md-default-fg-color--lighter); }
-.md-footer__title, .md-footer__direction { color: var(--md-default-fg-color--light); }
+/* ---- Previous / next arrows, centred vertically at the page edges -------- */
+.md-footer { display: none; }
+.page-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--md-default-fg-color--lighter) !important;
+  border-radius: 50%;
+  transition: color .15s, background-color .15s;
+}
+.page-arrow:hover { color: var(--accent) !important; background: var(--accent-soft); }
+.page-arrow--prev { left: 0.4rem; }
+.page-arrow--next { right: 0.4rem; }
+@media screen and (min-width: 60em) {
+  /* sit just inside the table of contents */
+  .page-arrow--next { right: 13.4rem; }
+}
+@media screen and (min-width: 76.25em) {
+  /* sit just right of the navigation sidebar */
+  .page-arrow--prev { left: 12.5rem; }
+  .sidebar-hidden .page-arrow--prev { left: 0.4rem; }
+}
+/* Pages with no table of contents (e.g. the home page, `hide: toc`): the
+   text runs to the right edge, so the next arrow moves to the window edge
+   and the text keeps a gutter for it instead of running under it. */
+@media screen and (min-width: 60em) {
+  body:has(.md-sidebar--secondary[hidden]) .page-arrow--next { right: 0.4rem; }
+  .md-main__inner:has(> .md-sidebar--secondary[hidden]) .md-content__inner {
+    margin-right: 3.2rem;
+  }
+}
+@media print { .page-arrow { display: none; } }
+
+/* ---- Inline accent utilities ------------------------------------------- */
+/* Usage: <span class="accent">text</span>  or  **text**{ .accent } (attr_list) */
+.md-typeset .accent { color: var(--accent); }
+.md-typeset .accent-bg {
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0 0.2em;
+  border-radius: 0.15em;
+}
