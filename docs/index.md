@@ -14,46 +14,54 @@ Archive personal study notes, project description, and more. Pick a section, or 
 -   :material-sigma: **[Statistics & Probability](stats/index.md)**
 
     ---
-    Distributions, inference, hypothesis tests, A/B testing.
+    Probability, distributions, inference, hypothesis testing, A/B testing.
 
--   :material-chart-scatter-plot: **[Machine Learning](ml/index.md)**
-
-    ---
-    Bias–variance, regularisation, trees, metrics.
-
--   :material-graph-outline: **[Deep Learning](deep-learning/index.md)**
+-   :material-code-braces: **[Programming](coding/index.md)**
 
     ---
-    Backprop, optimisers, CNNs, RNNs, attention.
-
--   :material-robot-outline: **[AI & LLMs](ai/index.md)**
-
-    ---
-    Transformers, fine-tuning, RAG, agents, evals.
-
--   :material-code-braces: **[Coding](coding/index.md)**
-
-    ---
-    Python, data structures, algorithms.
+    Python, data structures and algorithms, pandas/NumPy exercises.
 
 -   :material-database-outline: **[SQL](sql/index.md)**
 
     ---
-    Joins, window functions, query patterns.
+    Joins, window functions, aggregation and query patterns.
+
+-   :material-chart-scatter-plot: **[Machine Learning](ml/index.md)**
+
+    ---
+    Bias–variance, regularisation, trees and ensembles, evaluation metrics.
 
 -   :material-sitemap-outline: **[ML System Design](system-design/index.md)**
 
     ---
-    Framing, data, serving, monitoring.
+    Problem framing, data, modelling, serving, monitoring.
 
--   :material-account-voice: **[Behavioral](behavioral/index.md)**
+-   :material-graph-outline: **[Deep Learning](deep-learning/index.md)**
 
     ---
-    STAR stories and project deep-dives.
+    Backpropagation, optimisation, CNNs, RNNs, attention.
+
+-   :material-robot-outline: **[AI](ai/index.md)**
+
+    ---
+    Transformers and large language models.
+
+-   :material-text-recognition: **[NLP](nlp/index.md)**
+
+    ---
+    Sentiment analysis, vector space models, machine translation, with labs.
 
 </div>
 
 ## Research and Technical Projects
 
+Coming soon.
 
 ## Prep for Interview
+
+- [Behavioral Interview](behavioral.md)
+
+## Meta
+
+- [Writing guide](guide.md): formatting cheat sheet for adding notes.
+- [Tags](tags.md): every page grouped by its tags.
