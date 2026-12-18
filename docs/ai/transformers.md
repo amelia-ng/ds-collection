@@ -1,8 +1,3 @@
----
-tags:
-  - AI & LLMs
----
-
 # Transformers
 
 !!! note "Draft"

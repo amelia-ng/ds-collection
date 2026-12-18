@@ -1,8 +1,3 @@
----
-tags:
-  - ML System Design
----
-
 # Recommender Systems
 
 !!! note "Draft"

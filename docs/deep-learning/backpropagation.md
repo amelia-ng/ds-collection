@@ -1,8 +1,3 @@
----
-tags:
-  - Deep Learning
----
-
 # Backpropagation
 
 !!! note "Draft"

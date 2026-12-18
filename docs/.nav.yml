@@ -9,11 +9,11 @@ nav:
       - Machine Learning: ml
       - ML System Design: system-design
       - Deep Learning: deep-learning
-      - AI: ai
       - NLP: nlp
+      - AI: ai
+      - Agentic AI: agentic-ai
 
   - Interview Prep: 
       - behavioral.md
   - Meta:
       - Writing guide: guide.md
-      - Tags: tags.md

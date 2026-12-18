@@ -51,6 +51,11 @@ Archive personal study notes, project description, and more. Pick a section, or 
     ---
     Sentiment analysis, vector space models, machine translation, with labs.
 
+-   :material-robot-industrial-outline: **[Agentic AI](agentic-ai/index.md)**
+
+    ---
+    LLM agents, tool use, planning, memory and multi-agent systems.
+
 </div>
 
 ## Research and Technical Projects
@@ -64,4 +69,3 @@ Coming soon.
 ## Meta
 
 - [Writing guide](guide.md): formatting cheat sheet for adding notes.
-- [Tags](tags.md): every page grouped by its tags.

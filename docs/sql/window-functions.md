@@ -1,8 +1,3 @@
----
-tags:
-  - SQL
----
-
 # Window Functions
 
 !!! note "Draft"

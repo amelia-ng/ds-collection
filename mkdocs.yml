@@ -59,7 +59,6 @@ extra_javascript:
 
 plugins:
   - search
-  - tags
   - awesome-nav
   - mkdocs-jupyter:
       include_source: true      # "download notebook" link on each page

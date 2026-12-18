@@ -1,8 +1,3 @@
----
-tags:
-  - Coding
----
-
 # Arrays & Hashing
 
 !!! note "Draft"

@@ -1,8 +1,3 @@
----
-tags:
-  - Meta
----
-
 # Writing guide
 
 A cheat sheet for the formatting this site supports. Copy what you need.
@@ -116,18 +111,6 @@ graph LR
 ```mermaid
 graph LR
   Data --> Features --> Model --> Serving
-```
-
-## Tags
-
-Add tags at the very top of a page. They show on the [Tags](tags.md) page:
-
-```yaml
----
-tags:
-  - Machine Learning
-  - Medium
----
 ```
 
 ## Icons and Emojis

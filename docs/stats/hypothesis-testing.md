@@ -1,8 +1,3 @@
----
-tags:
-  - Statistics & Probability
----
-
 # Hypothesis Testing
 
 !!! note "Draft"

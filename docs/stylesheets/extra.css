@@ -312,15 +312,6 @@ body { font-feature-settings: "kern", "liga", "onum"; }
 .md-typeset table:not([class]) td,
 .md-typeset table:not([class]) th { padding: 0.45em 0.8em; }
 
-/* ---- Tags (difficulty / topic labels) ------------------------------------ */
-.md-typeset .md-tag {
-  font-size: 0.66rem;
-  font-weight: normal;
-  padding: 0.2em 0.65em;
-  background: var(--accent-soft);
-  color: var(--accent);
-}
-
 /* ---- Home page section cards --------------------------------------------- */
 .md-typeset .grid.cards > ul > li {
   border: 1px solid var(--rule);

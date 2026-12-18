@@ -1,8 +1,3 @@
----
-tags:
-  - Machine Learning
----
-
 # Bias–Variance Trade-off
 
 !!! note "Draft"
